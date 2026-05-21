@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "title": "TikTok Shop Affiliate · BI Dashboard",
+    "period": "Dec 2024 – Jun 2025",
+    "period_label": "6 months · T6/2025 partial",
+    "nsm_label": "Actual Commission Base",
+    "nsm_description": "NSM được chọn vì phản ánh doanh thu thực tế kích hoạt hoa hồng — không bị biến dạng bởi cơ chế PIT hay chia sẻ. Đây là chỉ số duy nhất đồng thời đo được sức kéo của Creator và hiệu quả của sản phẩm."
+  },
+  "summary": {
+    "gmv": 5636,
+    "commission": 605.5,
+    "orders": 39458,
+    "refund_rate": 0.15,
+    "active_creators": 3,
+    "commission_rate": 10.74,
+    "gmv_note": "Peak T2: 1,551tr · Đang giảm mạnh",
+    "gmv_change": -36.2,
+    "commission_change": -29.9,
+    "orders_change": -49.3,
+    "orders_note": "Avg: 6,576/tháng · T2 peak: 15,417",
+    "refund_note": "Tổng 61 đơn hoàn / 40,898 qty",
+    "refund_alert": "T5: 0.42% (+282%!)",
+    "creators_note": "Không thay đổi 6 tháng"
+  },
+  "trend": [
+    { "month": "T1", "gmv": 1531.6, "commission": 162.4 },
+    { "month": "T2", "gmv": 1551.1, "commission": 126.5 },
+    { "month": "T3", "gmv": 989.9,  "commission": 115.8 },
+    { "month": "T4", "gmv": 860.8,  "commission": 105.4 },
+    { "month": "T5", "gmv": 549.2,  "commission": 73.9  },
+    { "month": "T6", "gmv": 153.2,  "commission": 21.6  }
+  ],
+  "creators": [
+    { "name": "goc.cua.ru",     "commission": 325.1, "share": 53.7, "orders": 6267  },
+    { "name": "miibeo_",        "commission": 279.9, "share": 46.2, "orders": 33152 },
+    { "name": "anphuongtruong", "commission": 0.5,   "share": 0.1,  "orders": 39    }
+  ],
+  "hhi_index": 0.497,
+  "content_types": [
+    { "type": "Video",      "gmv": 3755,  "commission": 310.4, "rate": 8.3,  "orders": 34023 },
+    { "type": "Livestream", "gmv": 1623,  "commission": 263.3, "rate": 16.2, "orders": 4386  },
+    { "type": "Showcase",   "gmv": 258,   "commission": 31.8,  "rate": 12.3, "orders": 1041  },
+    { "type": "Link share", "gmv": 0.3,   "commission": 0.02,  "rate": 6.3,  "orders": 8     }
+  ],
+  "risk_monitoring": [
+    { "month": "T1", "refund_rate": 0.11, "orders": 11365, "gmv": 1531.6 },
+    { "month": "T2", "refund_rate": 0.11, "orders": 15417, "gmv": 1551.1 },
+    { "month": "T3", "refund_rate": 0.27, "orders": 5313,  "gmv": 989.9  },
+    { "month": "T4", "refund_rate": 0.11, "orders": 4542,  "gmv": 860.8  },
+    { "month": "T5", "refund_rate": 0.42, "orders": 2301,  "gmv": 549.2  },
+    { "month": "T6", "refund_rate": 0.19, "orders": 520,   "gmv": 153.2  }
+  ],
+  "shops": [
+    { "name": "OBG VN",         "commission": 146.9, "rate": 19.9 },
+    { "name": "Grace & Glow",   "commission": 91.5,  "rate": 0    },
+    { "name": "Moaw Moaws",     "commission": 54.9,  "rate": 0    },
+    { "name": "Hasol Hair",     "commission": 51.8,  "rate": 0    },
+    { "name": "GlowCode",       "commission": 43.4,  "rate": 0    },
+    { "name": "Dentific",       "commission": 42.7,  "rate": 0    },
+    { "name": "Lilith & Eve",   "commission": 13.8,  "rate": 0    },
+    { "name": "MEDIHEAL",       "commission": 13.4,  "rate": 0    }
+  ],
+  "bank_reconciliation": [
+    { "period": "Tháng 12/2024",          "bank": 132001772, "ic": 132001772, "aff": 0        },
+    { "period": "Tháng 1/2025",           "bank": 35356536,  "ic": 35314485,  "aff": 42051    },
+    { "period": "Tháng 2/2025",           "bank": 21461201,  "ic": 21394751,  "aff": 66450    },
+    { "period": "Tháng 3/2025",           "bank": 90505828,  "ic": 90505828,  "aff": 0        },
+    { "period": "Tháng 4/2025",           "bank": 82016611,  "ic": 81999111,  "aff": 17500    },
+    { "period": "Tháng 5/2025",           "bank": 80319268,  "ic": 78883669,  "aff": 1435599  },
+    { "period": "Tháng 6/2025 ⚠ partial", "bank": 11584646,  "ic": 2395716,   "aff": 9188930  }
+  ],
+  "operational_summary": {
+    "total_bank": 453.2,
+    "recon_accuracy": 100,
+    "pending_t6": 21.6,
+    "aff_commission_total": 12.2,
+    "active_aff_campaigns": 5,
+    "bank_period": "Dec/24 – Jun/25 · TCB Account",
+    "aff_t6_growth": 354,
+    "aff6_share": 81
+  },
+  "aff_campaigns": [
+    { "id": "AFF1", "commission": 0.095, "gmv": 0,     "orders": 0    },
+    { "id": "AFF2", "commission": 0.018, "gmv": 0,     "orders": 0    },
+    { "id": "AFF3", "commission": 0.013, "gmv": 0,     "orders": 0    },
+    { "id": "AFF5", "commission": 2.186, "gmv": 0,     "orders": 0    },
+    { "id": "AFF6", "commission": 9.919, "gmv": 252.2, "orders": 2191 }
+  ],
+  "payout_trend": [
+    { "period": "Dec/24", "bank": 132.0, "tiktok": 132.0 },
+    { "period": "T1/25",  "bank": 35.4,  "tiktok": 35.4  },
+    { "period": "T2/25",  "bank": 21.5,  "tiktok": 21.5  },
+    { "period": "T3/25",  "bank": 90.5,  "tiktok": 90.5  },
+    { "period": "T4/25",  "bank": 82.0,  "tiktok": 82.0  },
+    { "period": "T5/25",  "bank": 80.3,  "tiktok": 80.3  },
+    { "period": "T6/25*", "bank": 11.6,  "tiktok": 11.6  }
+  ],
+  "insights": [
+    {
+      "type": "danger",
+      "icon": "ti-alert-circle",
+      "body": "Top 2 creators = <strong>99.9%</strong> commission. 1 creator dừng → business sụp đổ.",
+      "action": "→ Tuyển 5-8 KOL mới ngay",
+      "action_color": "#DC2626"
+    },
+    {
+      "type": "warning",
+      "icon": "ti-trending-down",
+      "body": "GMV giảm <strong>90%</strong> từ đỉnh T2→T6. Active creators không tăng = bottleneck tăng trưởng.",
+      "action": "→ Diversify creator pool",
+      "action_color": "#D97706"
+    },
+    {
+      "type": "success",
+      "icon": "ti-video",
+      "body": "Livestream: 11.1% đơn nhưng <strong>43.5%</strong> commission → Tỷ lệ chuyển đổi cao nhất.",
+      "action": "→ Scale Livestream 3-4x",
+      "action_color": "#059669"
+    },
+    {
+      "type": "info",
+      "icon": "ti-chart-bar",
+      "body": "OBG VN: commission/GMV = <strong>19.9%</strong> — cao nhất thị trường. Biên tốt, cần scale đơn.",
+      "action": "→ Push OBG products ưu tiên",
+      "action_color": "#1D4ED8"
+    },
+    {
+      "type": "danger",
+      "icon": "ti-arrow-back-up",
+      "body": "Refund rate T5 = <strong>0.42%</strong> — bất thường nhất 6 tháng. Cần audit batch T5.",
+      "action": "→ Liên hệ shop kiểm tra T5",
+      "action_color": "#DC2626"
+    }
+  ],
+  "operational_alerts": [
+    {
+      "type": "red",
+      "icon": "ti-alert-circle",
+      "title": "Creator Concentration Risk",
+      "body": "2 creators = 99.9% commission. Mất 1 creator là mất tất cả. HHI = 0.497 (ngưỡng nguy hiểm).",
+      "action": "→ Mở rộng lên 5-8 creators trong 60 ngày"
+    },
+    {
+      "type": "orange",
+      "icon": "ti-arrow-back-up",
+      "title": "Refund Spike — Tháng 5",
+      "body": "Refund rate T5 = 0.42% (+282% vs T4). 10 đơn hoàn. Cần audit ngay batch đơn tháng 5.",
+      "action": "→ Liên hệ shop, kiểm tra chất lượng sản phẩm"
+    },
+    {
+      "type": "green",
+      "icon": "ti-circle-check",
+      "title": "Bank Recon — 100% Match",
+      "body": "7/7 kỳ đối soát khớp hoàn toàn. Không có chênh lệch. Quy trình tài chính hoạt động tốt.",
+      "action": "→ Duy trì quy trình · Lưu trữ báo cáo hàng tháng"
+    },
+    {
+      "type": "red",
+      "icon": "ti-trending-down",
+      "title": "GMV Declining — 4 tháng liên tiếp",
+      "body": "GMV giảm từ 1,551M (T2) xuống 153M (T6) — giảm 90%. Số creators không tăng = root cause.",
+      "action": "→ Kích hoạt lại campaigns · Tuyển creator mới"
+    },
+    {
+      "type": "orange",
+      "icon": "ti-building-store",
+      "title": "AFF Client Dependency",
+      "body": "AFF6 (Romano/Wipro) = 81% tổng AFF commission. 1 client AFF = bottleneck. Rủi ro cao nếu hợp đồng kết thúc.",
+      "action": "→ Đa dạng hóa AFF clients lên 3-5 brands"
+    },
+    {
+      "type": "green",
+      "icon": "ti-rocket",
+      "title": "AFF Growth Momentum",
+      "body": "AFF commission tăng 104x: từ 94K (T1) → 9.9M (T6). Mô hình AFF hoạt động. Cần nhân rộng.",
+      "action": "→ Mở rộng AFF model sang 5-10 brands mới"
+    }
+  ]
+}
